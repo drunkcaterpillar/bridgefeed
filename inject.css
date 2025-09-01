@@ -1,0 +1,39 @@
+.bf-reveal {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  padding: 6px 10px;
+  border-radius: 16px;
+  border: 1px solid #999;
+  background: #fff;
+  cursor: pointer;
+}
+.bf-chip {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  padding: 6px 10px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  font-size: 12px;
+}
+.bf-bridge {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 8px 0;
+  background: #fafafa;
+}
+.bf-bridge-title {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 4px;
+}
+.bf-bridge a {
+  font-weight: 600;
+  text-decoration: underline;
+}

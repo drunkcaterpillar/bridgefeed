@@ -1,0 +1,20 @@
+[
+  {
+    "id": "climate_cons_case",
+    "title": "A conservative case for climate tech",
+    "url": "https://example.com/conservative-climate",
+    "summary": "Market incentives for decarbonization.",
+    "topic": "climate",
+    "ideology": -6,
+    "tone": "civil"
+  },
+  {
+    "id": "immig_left_nuance",
+    "title": "Why border policy is complicated",
+    "url": "https://example.com/border-nuance",
+    "summary": "Tradeoffs and shared goals.",
+    "topic": "immigration",
+    "ideology": 6,
+    "tone": "civil"
+  }
+]

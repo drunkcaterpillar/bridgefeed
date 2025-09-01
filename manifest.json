@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "BridgeFeed (prototype)",
+  "version": "0.1.0",
+  "description": "LLM-guided feed calmer for X: blur bait/hostility, inject balanced cards, nudge empathy.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*",
+    "https://api.groq.com/*"
+  ],
+  "background": { "service_worker": "sw.js" },
+  "action": { "default_popup": "popup.html" },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": [
+        "lib/extract.global.js",
+        "lib/ui.global.js",
+        "lib/rating.global.js",
+        "lib/storage.global.js",
+        "content.js"
+      ],
+      "css": ["inject.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": { "128": "icon128.png" },
+  "web_accessible_resources": [
+    {
+      "resources": ["data/catalog.json"],
+      "matches": ["https://x.com/*", "https://twitter.com/*"]
+    }
+  ]
+}

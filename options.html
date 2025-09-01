@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>BridgeFeed Settings</title>
+  </head>
+  <body>
+    <h3>BridgeFeed Settings</h3>
+    <label>Groq API Key <input id="apikey" type="password" size="60" /></label
+    ><br /><br />
+    <label
+      >Model
+      <input id="model" value="llama3-70b-8192" /> </label
+    ><br /><br />
+    <label
+      >Your self-placement (-10 left .. +10 right)
+      <input id="self" type="range" min="-10" max="10" value="0" />
+      <span id="selfv">0</span> </label
+    ><br /><br />
+    <label
+      >Your in-party
+      <select id="party">
+        <option>left</option>
+        <option>right</option>
+        <option>unknown</option>
+      </select> </label
+    ><br /><br />
+    <label>Use Groq <input id="useGroq" type="checkbox" checked /></label
+    ><br /><br />
+    <button id="save">Save</button>
+    <span id="status"></span>
+    <script src="options.js"></script>
+  </body>
+</html>
